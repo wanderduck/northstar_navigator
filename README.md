@@ -187,11 +187,11 @@ To ensure the model accurately translates dense bureaucratic language into acces
 
 ```mermaid
 graph TD
-    classDef script,stroke:#000,stroke-width:2px;
-    classDef data,stroke:#000,stroke-width:2px;
-    classDef deploy,stroke:#000,stroke-width:2px;
-    classDef train,stroke:#000,stroke-width:2px;
-    classDef notebook,stroke:#000,stroke-width:2px;
+    classDef script stroke:#000,stroke-width:2px;
+    classDef data stroke:#000,stroke-width:2px;
+    classDef deploy stroke:#000,stroke-width:2px;
+    classDef train stroke:#000,stroke-width:2px;
+    classDef notebook stroke:#000,stroke-width:2px;
 
     subgraph Data Layer
         D_RAW["data/raw/ <br/>(County pages, DHS, SAM.gov)"]:::data
