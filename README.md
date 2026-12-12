@@ -1,4 +1,5 @@
 # NorthStar Navigator
+![NorthStar Navigator Banner](notebook_images/NorthStar_Navigator_banner.png)
 
 **[Live Demo](https://navigator.wanderduck.dev)** | **[GGUF Model](https://huggingface.co/wanderduck/northstar-navigator-gguf)** | **[Kaggle Competition](https://www.kaggle.com/competitions/gemma-4-good-hackathon)**
 
