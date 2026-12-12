@@ -170,10 +170,10 @@ flowchart TD
     ResponseGen -. "Enforces Tone & Disclaimers" .-> Prompts
     ResponseGen -. "Adjusts Level" .-> Readability
 
-    style App fill:#f9f,stroke:#333,stroke-width:2px
-    style Intake fill:#bbf,stroke:#333
-    style Eligibility fill:#bbf,stroke:#333
-    style ResponseGen fill:#bbf,stroke:#333
+    style App stroke:#333,stroke-width:2px
+    style Intake stroke:#333
+    style Eligibility stroke:#333
+    style ResponseGen stroke:#333
 ```
 
 ### 3. Training, Scripts, and Deployment
